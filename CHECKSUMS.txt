@@ -1,0 +1,5 @@
+# Official SHA-256 checksums for Interview Ninja V3 (Windows)
+# Source: https://interview-ninja.com/downloads/Interview-Ninja-Setup.exe
+
+# Version: 3.5.6 (2026-12-15, size: 15744646 bytes)
+afd04ddc19f4bcbb5fce022297e993feeb4e3e571adc6377914af69f75d30dce  Interview-Ninja-Setup.exe
