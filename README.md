@@ -3,7 +3,7 @@
 Официальный публичный репозиторий релизов, истории изменений и контрольных сумм **Interview Ninja V3** — невидимого ИИ-помощника для прохождения технических и IT-собеседований в реальном времени.
 
 - **Официальный сайт:** [interview-ninja.com](https://interview-ninja.com/)
-- **Скачать для Windows:** [Interview-Ninja-Setup.exe](https://interview-ninja.com/downloads/Interview-Ninja-Setup.exe) *(текущая версия: `v3.5.6`)*
+- **Скачать для Windows:** [Interview-Ninja-Setup.exe](https://interview-ninja.com/downloads/Interview-Ninja-Setup.exe) *(текущая версия: `v3.6.0`)*
 - **Тарифы и пробный доступ:** [interview-ninja.com/pricing](https://interview-ninja.com/pricing)
 - **Проверка невидимости в браузере:** [Browser Detection Lab](https://interview-ninja.com/browser-detection-lab) ([исходный код на GitHub](https://github.com/appinterviewninja/browser-detection-lab))
 - **Telegram-канал:** [@interview_ninja_channel](https://t.me/interview_ninja_channel)
@@ -34,10 +34,10 @@
 Get-FileHash .\Interview-Ninja-Setup.exe -Algorithm SHA256
 ```
 
-Актуальная версия **`v3.5.6`** (`15 декабря 2026`, `15 744 646` байт):
+Актуальная версия **`v3.6.0`** (`21 декабря 2026`, `15 790 781` байт):
 
 ```text
-afd04ddc19f4bcbb5fce022297e993feeb4e3e571adc6377914af69f75d30dce  Interview-Ninja-Setup.exe
+23e692b7a3d62ad01d33b8900fb5e961c9a682c86ad9687d92ff840792a4dcfc  Interview-Ninja-Setup.exe
 ```
 
 Перед запуском вы также можете проверить установщик через [VirusTotal](https://www.virustotal.com/) и протестировать незаметность окна в открытом стенде [Browser Detection Lab](https://github.com/appinterviewninja/browser-detection-lab).
